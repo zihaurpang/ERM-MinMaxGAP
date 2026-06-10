@@ -1,4 +1,4 @@
-# ERM-MinMaxGAP for MELD-ST SER
+# ERM-MinMaxGAP
 
 This repository contains preprocessing, training, inference, and evaluation entrypoints for ERM-MinMaxGAP on multilingual MELD-ST speech emotion recognition.
 
