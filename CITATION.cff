@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "ERM-MinMaxGAP: Benchmarking and Mitigating Gender Bias in Multilingual Multimodal Speech-LLM Emotion Recognition"
+authors:
+  - family-names: Pang
+    given-names: Zi Haur
+  - family-names: Gao
+    given-names: Xiaoxue
+  - family-names: Kawahara
+    given-names: Tatsuya
+  - family-names: Chen
+    given-names: Nancy F.
+year: 2026
+url: "https://arxiv.org/abs/2603.21050"

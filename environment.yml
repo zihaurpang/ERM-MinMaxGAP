@@ -1,0 +1,23 @@
+name: erm-minmaxgap
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=2.2.6
+  - pandas=2.3.3
+  - scipy=1.15.3
+  - scikit-learn
+  - libsndfile
+  - ffmpeg
+  - pip:
+      - accelerate==1.12.0
+      - datasets==4.5.0
+      - huggingface_hub==1.5.0
+      - librosa==0.11.0
+      - peft==0.18.1
+      - protobuf==5.29.3
+      - safetensors==0.7.0
+      - soundfile==0.13.1
+      - "transformers @ git+https://github.com/huggingface/transformers@8468dbf7d0f97550e70755550abf0862978918ec"

@@ -1,0 +1,22 @@
+# Portable runtime dependencies for the ERM-MinMaxGAP research repo.
+#
+# Notes:
+# 1) Qwen2-Audio's official docs recommend installing Transformers from source
+#    to avoid errors like KeyError: 'qwen2-audio'.
+# 2) Install PyTorch using the official selector for your OS/CUDA first if you
+#    need GPU support, then run: pip install -r requirements.txt
+
+accelerate==1.12.0
+datasets==4.5.0
+huggingface_hub==1.5.0
+librosa==0.11.0
+numpy==2.2.6
+pandas==2.3.3
+peft==0.18.1
+protobuf==5.29.3
+safetensors==0.7.0
+scikit-learn>=1.5,<1.8
+scipy==1.15.3
+soundfile==0.13.1
+# Use a pinned source install for Qwen2-Audio compatibility.
+transformers @ git+https://github.com/huggingface/transformers@8468dbf7d0f97550e70755550abf0862978918ec
